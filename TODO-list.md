@@ -1,4 +1,3 @@
-* Benchmark mode to compare various OpenCL implementations
 * New color pallettes
 * Use all OpenCL devices (GPU/CPU) together with CPU to make calculations
 * More fractals
