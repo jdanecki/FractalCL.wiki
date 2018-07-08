@@ -8,6 +8,6 @@ Welcome to the FractalCL wiki!
 * More fractals
 * Save/load kernel parameters
 * Save rendered image
-* Use OpenCV to image manipulations
+* Use OpenCV for image manipulations
 * Gtk/Qt port
 
